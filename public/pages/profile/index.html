@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Suggestions · SkillSwap</title>
+
+    <!-- ORDER MATTERS: later files can use what earlier files define -->
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+    <!-- Paste the team's shared header markup here (it is styled by header.css, not by us) -->
+
+    <main class="home-main">
+        <article class="home-profile-card">
+
+            <div class="home-card-cover">
+                <span class="home-card-badge">Available · Weekends</span>
+            </div>
+
+            <div class="home-card-body">
+                <img src="argha.jpg" alt="Argha Ghosh" class="home-card-avatar">
+
+                <div class="home-card-identity">
+                    <h3 class="home-card-name">Argha Ghosh</h3>
+                    <p class="home-card-headline">SDE at Google</p>
+                    <p class="home-card-mutual">10 mutual connections</p>
+                </div>
+
+                <div class="home-card-info">
+                    <div class="home-card-row">
+                        <span class="home-card-label">Can teach</span>
+                        <div class="home-card-tags">
+                            <span class="home-tag">Java</span>
+                            <span class="home-tag">HTML</span>
+                            <span class="home-tag">CSS</span>
+                        </div>
+                    </div>
+
+                    <div class="home-card-row">
+                        <span class="home-card-label">Wants to learn</span>
+                        <div class="home-card-tags">
+                            <span class="home-tag home-tag-learn">Python</span>
+                            <span class="home-tag home-tag-learn">UI/UX Design</span>
+                        </div>
+                    </div>
+
+                    <div class="home-card-row">
+                        <span class="home-card-label">Experience</span>
+                        <span class="home-card-value">Intermediate</span>
+                    </div>
+                </div>
+
+                <div class="home-card-actions">
+                    <button type="button" class="home-btn-primary" onclick="sendRequest(this)">Connect</button>
+                    <!-- It navigates to another page, so it is a link (<a>), not a button -->
+                    <a class="home-btn-secondary" href="dashboard.html?id=argha">View Profile</a>
+                </div>
+            </div>
+
+        </article>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

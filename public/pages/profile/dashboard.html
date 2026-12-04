@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile · SkillSwap</title>
+
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+
+    <!-- Paste the team's shared header markup here (styled by header.css) -->
+
+    <main class="profile-main">
+        <a href="index.html" class="profile-back-link">← Back to suggestions</a>
+
+        <!-- Hero -->
+        <section class="profile-card profile-hero">
+            <div class="profile-cover">
+                <span class="profile-badge">Available · Weekends</span>
+            </div>
+
+            <div class="profile-hero-body">
+                <img class="profile-avatar" src="argha.jpg" alt="Argha Ghosh">
+                <div class="profile-hero-row">
+                    <div class="profile-hero-text">
+                        <h1 class="profile-name">Argha Ghosh</h1>
+                        <p class="profile-handle">@argha_ghosh</p>
+                    </div>
+                    <div class="profile-hero-actions">
+                        <button type="button" class="profile-btn-primary" onclick="sendRequest(this)">Send SkillSwap Request</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="profile-stats">
+                <div class="profile-stat">
+                    <div class="profile-stat-value">4.7 / 5</div>
+                    <div class="profile-stars" aria-label="Rated 4.7 out of 5">★★★★★</div>
+                    <div class="profile-stat-label">Rating</div>
+                </div>
+                <div class="profile-stat"><div class="profile-stat-value">14</div><div class="profile-stat-label">Skill swaps</div></div>
+                <div class="profile-stat"><div class="profile-stat-value">240</div><div class="profile-stat-label">Connections</div></div>
+                <div class="profile-stat"><div class="profile-stat-value">10</div><div class="profile-stat-label">Mutual</div></div>
+                <div class="profile-stat"><div class="profile-stat-value">Mar 2025</div><div class="profile-stat-label">Member since</div></div>
+            </div>
+        </section>
+
+        <div class="profile-layout">
+
+            <!-- Main column -->
+            <div class="profile-column">
+                <section class="profile-card">
+                    <h2 class="profile-section-title">About</h2>
+                    <p class="profile-bio">I enjoy breaking complex topics into small, practical steps. Happy to trade backend knowledge for design skills.</p>
+                </section>
+
+                <section class="profile-card">
+                    <h2 class="profile-section-title">Skills</h2>
+                    <div class="profile-field">
+                        <span class="profile-label">Can teach</span>
+                        <div class="profile-tags">
+                            <span class="profile-tag">Java</span>
+                            <span class="profile-tag">HTML</span>
+                            <span class="profile-tag">CSS</span>
+                        </div>
+                    </div>
+                    <div class="profile-field">
+                        <span class="profile-label">Wants to learn</span>
+                        <div class="profile-tags">
+                            <span class="profile-tag profile-tag-learn">Python</span>
+                            <span class="profile-tag profile-tag-learn">UI/UX Design</span>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="profile-card">
+                    <h2 class="profile-section-title">Interests</h2>
+                    <div class="profile-field">
+                        <span class="profile-label">Teaching interests</span>
+                        <div class="profile-tags"><span class="profile-tag">Backend basics</span></div>
+                    </div>
+                    <div class="profile-field">
+                        <span class="profile-label">Learning interests</span>
+                        <div class="profile-tags"><span class="profile-tag profile-tag-learn">Data analysis</span></div>
+                    </div>
+                    <div class="profile-field">
+                        <span class="profile-label">Personal &amp; professional</span>
+                        <div class="profile-tags">
+                            <span class="profile-tag">Open source</span>
+                            <span class="profile-tag">Chess</span>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="profile-card">
+                    <h2 class="profile-section-title">Reviews <span class="profile-count">(2)</span></h2>
+                    <div class="profile-review">
+                        <div class="profile-review-head">
+                            <span class="profile-reviewer">Ananya Sen</span>
+                            <span class="profile-stars" aria-label="5 out of 5 stars">★★★★★</span>
+                        </div>
+                        <span class="profile-review-date">Oct 2026</span>
+                        <p class="profile-review-text">Clear explanations and very patient.</p>
+                    </div>
+                    <div class="profile-review">
+                        <div class="profile-review-head">
+                            <span class="profile-reviewer">Rohit Das</span>
+                            <span class="profile-stars" aria-label="4 out of 5 stars">★★★★☆</span>
+                        </div>
+                        <span class="profile-review-date">Aug 2026</span>
+                        <p class="profile-review-text">Well prepared and punctual. Would swap again.</p>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Side column -->
+            <aside class="profile-sidebar">
+                <section class="profile-card">
+                    <h2 class="profile-section-title">Details</h2>
+                    <div class="profile-field"><span class="profile-label">Country</span><span class="profile-value">India</span></div>
+                    <div class="profile-field"><span class="profile-label">Experience</span><span class="profile-value">Intermediate</span></div>
+                    <div class="profile-field"><span class="profile-label">Availability</span><span class="profile-value">Weekends</span></div>
+                </section>
+
+                <section class="profile-card">
+                    <h2 class="profile-section-title">Education</h2>
+                    <div class="profile-field"><span class="profile-label">Degrees</span><span class="profile-value">BSc (Hons) Computer Science, pursuing</span></div>
+                    <div class="profile-field"><span class="profile-label">Qualifications</span><span class="profile-not-provided">Not provided</span></div>
+                </section>
+            </aside>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
