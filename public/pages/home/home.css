@@ -1,0 +1,168 @@
+/* ==========================================================
+   SkillSwap - home.css
+   Home page: heading, search bar and category dropdown.
+
+   Depends on: global.css, header.css (load in that order)
+   All colors, spacing, radius and transitions come from the
+   variables in global.css, so a future dark theme needs no
+   changes in this file.
+   ========================================================== */
+
+/* ---------- 1. Page wrapper ----------
+   Requires: <main class="home-main"> in home.html */
+.home-main {
+    max-width: var(--page-max-width);
+    margin: 0 auto;
+    padding: var(--spacing-xl) var(--spacing-lg);
+}
+
+/* ---------- 2. Heading section ---------- */
+#textContainer {
+    margin-bottom: var(--spacing-lg);
+    text-align: center;
+}
+
+#homeHeading {
+    margin: 0 0 var(--spacing-sm);
+    font-size: clamp(1.6rem, 4vw, 2.25rem);   /* scales with screen width */
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--text-primary);
+}
+
+#subHomeHeading {
+    margin: 0;
+    font-size: 1.05rem;
+    line-height: 1.5;
+    color: var(--text-secondary);
+}
+
+/* ---------- 3. Search + category row ---------- */
+#findCatagory {
+    display: flex;
+    align-items: stretch;
+    gap: var(--spacing-md);
+    max-width: 860px;
+    margin: 0 auto;
+}
+
+/* Shared look of the two boxes (search bar and dropdown bar) */
+#searchBar,
+#allCatagoryDropdownBar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 48px;
+    padding: 0 var(--spacing-md);
+    background-color: var(--surface-color);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-md);
+    box-shadow: var(--shadow-sm);
+    transition: border-color var(--transition-fast),
+                box-shadow var(--transition-fast);
+}
+
+#searchBar:hover,
+#allCatagoryDropdownBar:hover {
+    border-color: var(--text-muted);
+}
+
+/* Visible focus: the whole box highlights when the input/select inside is focused */
+#searchBar:focus-within,
+#allCatagoryDropdownBar:focus-within {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px var(--focus-ring-color);
+}
+
+/* ---------- 4. Search bar ---------- */
+#searchBar {
+    flex: 1;                     /* takes all the remaining width */
+    min-width: 0;                /* allows shrinking on small screens */
+}
+
+#searchIcon,
+#filterIcon {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    color: var(--text-muted);
+}
+
+#searchIcon svg,
+#filterIcon svg {
+    width: 20px;
+    height: 20px;
+}
+
+#searchTextBox {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+}
+
+#searchTextBox input {
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    border: none;
+    outline: none;               /* focus is shown by the parent's focus ring */
+    background: transparent;
+    font-family: inherit;
+    font-size: 1rem;             /* 16px stops iPhones from zooming on focus */
+    color: var(--text-primary);
+}
+
+#searchTextBox input::placeholder {
+    color: var(--text-muted);
+}
+
+/* ---------- 5. Category dropdown ---------- */
+#allCatagoryDropdownBar {
+    flex: 0 0 240px;             /* fixed width on desktop */
+}
+
+#allCategories {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    padding: 0;
+    border: none;
+    outline: none;               /* focus is shown by the parent's focus ring */
+    background: transparent;
+    font-family: inherit;
+    font-size: 1rem;
+    color: var(--text-primary);
+    cursor: pointer;
+}
+
+#allCategories option {
+    background-color: var(--surface-color);   /* keeps the list readable in dark theme */
+    color: var(--text-primary);
+}
+
+/* ==========================================================
+   RESPONSIVE BEHAVIOUR
+   ========================================================== */
+
+/* ---------- Tablet (<= 900px) ---------- */
+@media (max-width: 900px) {
+    .home-main {
+        padding: var(--spacing-lg) var(--spacing-md);
+    }
+
+    #allCatagoryDropdownBar {
+        flex-basis: 200px;
+    }
+}
+
+/* ---------- Mobile (<= 600px): search and dropdown stack vertically ---------- */
+@media (max-width: 600px) {
+    #findCatagory {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    #allCatagoryDropdownBar {
+        flex-basis: auto;        /* full width when stacked */
+    }
+}

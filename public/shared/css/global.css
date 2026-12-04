@@ -1,0 +1,98 @@
+/* ==========================================================
+   SkillSwap - global.css
+   Shared design tokens + base styles for EVERY page.
+   Load this file FIRST on every page, before header.css
+   and before the page's own CSS file.
+
+   Rule: colors/shadows are theme-dependent -> always use the
+   variables below, never hardcode a color in another file.
+   ========================================================== */
+
+/* ---------- 1. Design tokens: LIGHT theme (default) ---------- */
+:root {
+    color-scheme: light;
+
+    /* Brand colors */
+    --primary-color: #5b4bdb;          /* violet - left side of logo, active/focus accent */
+    --secondary-color: #f2704b;        /* coral  - right side of logo, secondary accent */
+    --secondary-soft-color: #fff5f2;   /* very light coral tint (hover backgrounds) */
+
+    /* Backgrounds and surfaces */
+    --background-color: #f6f7fb;       /* page background */
+    --surface-color: #ffffff;          /* header, cards, inputs */
+    --surface-hover-color: #f1f2fb;    /* hover / active background */
+
+    /* Text */
+    --text-primary: #14213d;           /* headings, main text (matches logo lettering) */
+    --text-secondary: #4a5568;         /* supporting text, inactive nav items */
+    --text-muted: #6b7280;             /* placeholders, icons inside inputs */
+
+    /* Borders and effects */
+    --border-color: #e3e6ee;
+    --focus-ring-color: rgba(91, 75, 219, 0.25);
+    --shadow-sm: 0 1px 4px rgba(20, 33, 61, 0.06);
+    --shadow-md: 0 4px 12px rgba(20, 33, 61, 0.08);
+
+    /* ---------- Theme-independent tokens ---------- */
+
+    /* Typography */
+    --font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+    /* Spacing scale */
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 16px;
+    --spacing-lg: 24px;
+    --spacing-xl: 40px;
+
+    /* Border radius */
+    --border-radius-sm: 6px;
+    --border-radius-md: 8px;
+    --border-radius-lg: 12px;
+
+    /* Transitions */
+    --transition-fast: 0.2s ease;
+    --transition-normal: 0.3s ease;
+
+    /* Layout */
+    --page-max-width: 1280px;
+    --header-height: 64px;
+    --bottom-nav-height: 62px;
+}
+
+/* ---------- 2. FUTURE dark theme (not active yet) ----------
+   When the theme toggle is built, JavaScript will set
+   <html data-theme="dark"> and this block will override only
+   the theme-dependent tokens above. No page CSS needs to change.
+
+[data-theme="dark"] {
+    color-scheme: dark;
+    --primary-color: ...;
+    --secondary-color: ...;
+    --secondary-soft-color: ...;
+    --background-color: ...;
+    --surface-color: ...;
+    --surface-hover-color: ...;
+    --text-primary: ...;
+    --text-secondary: ...;
+    --text-muted: ...;
+    --border-color: ...;
+    --focus-ring-color: ...;
+    --shadow-sm: ...;
+    --shadow-md: ...;
+}
+*/
+
+/* ---------- 3. Base styles ---------- */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;      /* padding/border do not enlarge elements */
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-family);
+    color: var(--text-primary);
+    background-color: var(--background-color);
+}

@@ -1,0 +1,237 @@
+/* ==========================================================
+   SkillSwap - header.css
+   Shared header / navigation bar used on every main page.
+   Layout: logo (left) | navigation (center) | sign out (right)
+   Mobile (<= 768px): navigation becomes a fixed bottom bar.
+
+   Depends on: global.css (load it first)
+   ========================================================== */
+
+/* ---------- 1. Header container ---------- */
+header {
+    position: sticky;            /* stays visible while scrolling */
+    top: 0;
+    z-index: 100;
+    background-color: var(--surface-color);
+    border-bottom: 1px solid var(--border-color);
+    box-shadow: var(--shadow-sm);
+}
+
+#header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--spacing-md);
+    max-width: var(--page-max-width);
+    height: var(--header-height);
+    margin: 0 auto;
+    padding: 0 var(--spacing-lg);
+}
+
+/* ---------- 2. Logo ---------- */
+#skillSwapLogo {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+}
+
+#skillSwapLogo img {
+    display: block;
+    height: 40px;
+    width: auto;                 /* keeps the logo's original proportions */
+}
+
+/* ---------- 3. Navigation links ---------- */
+#navBar {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+}
+
+#navBar a {
+    text-decoration: none;       /* removes default link underline */
+    color: inherit;
+}
+
+.navKey {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-sm) 14px;
+    border-radius: var(--border-radius-md);
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color var(--transition-fast),
+                color var(--transition-fast);
+}
+
+.navKeyLogo {
+    display: flex;
+    align-items: center;
+}
+
+.navKeyLogo svg {
+    width: 22px;
+    height: 22px;
+}
+
+.navKeytxt {
+    white-space: nowrap;         /* stops labels from wrapping to two lines */
+}
+
+.navKey:hover {
+    background-color: var(--surface-hover-color);
+    color: var(--primary-color);
+}
+
+/* Active page: add class="active" to the .navKey of the current page */
+.navKey.active {
+    background-color: var(--surface-hover-color);
+    color: var(--primary-color);
+}
+
+/* ---------- 4. Sign out ---------- */
+#signOut {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-sm) 14px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-md);
+    color: var(--text-primary);
+    font-size: 0.95rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: color var(--transition-fast),
+                border-color var(--transition-fast),
+                background-color var(--transition-fast);
+}
+
+#signOutLogo {
+    display: flex;
+    align-items: center;
+}
+
+#signOutLogo svg {
+    width: 20px;
+    height: 20px;
+}
+
+#signOutTxt {
+    white-space: nowrap;
+}
+
+#signOut:hover {
+    color: var(--secondary-color);
+    border-color: var(--secondary-color);
+    background-color: var(--secondary-soft-color);
+}
+
+/* ---------- 5. Keyboard accessibility ---------- */
+#navBar a:focus-visible,
+#signOut:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 2px;
+    border-radius: var(--border-radius-md);
+}
+
+/* ==========================================================
+   RESPONSIVE BEHAVIOUR
+   ========================================================== */
+
+/* ---------- Laptop / small desktop (<= 1024px): tighter spacing ---------- */
+@media (max-width: 1024px) {
+    #header {
+        padding: 0 var(--spacing-md);
+    }
+
+    .navKey {
+        padding: var(--spacing-sm) 10px;
+        gap: 6px;
+        font-size: 0.9rem;
+    }
+}
+
+/* ---------- Tablet (<= 900px): icons only in the top bar ---------- */
+@media (max-width: 900px) {
+    .navKeytxt {
+        display: none;
+    }
+
+    .navKey {
+        padding: 10px 12px;
+    }
+}
+
+/* ---------- Mobile (<= 768px): bottom navigation bar ---------- */
+@media (max-width: 768px) {
+    /* Leave room so page content is not hidden behind the bottom bar */
+    body {
+        padding-bottom: calc(var(--bottom-nav-height) + env(safe-area-inset-bottom, 0px));
+    }
+
+    #header {
+        height: 56px;
+    }
+
+    #skillSwapLogo img {
+        height: 34px;
+    }
+
+    /* The nav leaves the top bar and sticks to the bottom of the screen */
+    #navBar {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 100;
+        justify-content: space-around;
+        gap: 0;
+        height: calc(var(--bottom-nav-height) + env(safe-area-inset-bottom, 0px));
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+        background-color: var(--surface-color);
+        border-top: 1px solid var(--border-color);
+    }
+
+    #navBar a {
+        flex: 1;                 /* every item gets equal width */
+    }
+
+    /* Icon on top, small label underneath */
+    .navKey {
+        flex-direction: column;
+        justify-content: center;
+        gap: 2px;
+        height: var(--bottom-nav-height);
+        padding: 6px 2px;
+        border-radius: 0;
+        font-size: 0.68rem;
+    }
+
+    .navKeytxt {
+        display: block;          /* show labels again on mobile */
+    }
+
+    .navKey:hover,
+    .navKey.active {
+        background-color: transparent;
+    }
+
+    #signOut {
+        padding: var(--spacing-sm) 10px;
+    }
+}
+
+/* ---------- Small phones (<= 480px): sign out becomes icon only ---------- */
+@media (max-width: 480px) {
+    #header {
+        padding: 0 12px;
+    }
+
+    #signOutTxt {
+        display: none;
+    }
+}
