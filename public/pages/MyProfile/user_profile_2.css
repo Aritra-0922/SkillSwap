@@ -1,0 +1,232 @@
+/* ==========================================================
+   SkillSwap - user_profile.css
+   Page: Profile page
+   Depends on: global.css, header.css (load in that order)
+   All colors, shadows, spacing, radius and transitions come from
+   global.css variables, so the dark theme needs no changes here.
+   ========================================================== */
+
+/* ---------- 1. Page wrapper ---------- */
+.profile-page {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+    max-width: var(--page-max-width);
+    margin: 0 auto;
+    padding: var(--spacing-lg) var(--spacing-md);
+}
+
+/* One section = one centered card */
+.profile-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-md);
+    width: 100%;
+}
+
+/* ---------- 2. Card, cover and section headings ---------- */
+.profile-card {
+    width: 100%;
+    max-width: 520px;
+    padding: var(--spacing-lg);
+    background-color: var(--surface-color);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-lg);
+    box-shadow: var(--shadow-sm);
+    transition: box-shadow var(--transition-fast);
+}
+.profile-card:hover { box-shadow: var(--shadow-md); }
+
+.profile-cover {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    min-height: 96px;
+    padding: var(--spacing-md);
+    background-color: var(--surface-hover-color);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-md);
+}
+.profile-cover h2 {
+    margin: 0;
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+.profile-cover p {
+    margin: var(--spacing-sm) 0 0;
+    font-size: 1rem;
+    color: var(--text-secondary);
+}
+
+/* Heading with an action button on the right */
+.profile-section-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--spacing-md);
+}
+
+/* ---------- 3. Student info (avatar + text) ---------- */
+.profile-main {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    margin-top: var(--spacing-md);
+}
+
+.profile-avatar {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 108px;
+    height: 108px;
+    background-color: var(--surface-hover-color);
+    border: 1px solid var(--border-color);
+    border-radius: 50%;
+}
+.profile-avatar svg {
+    width: 30px;
+    height: 30px;
+    fill: none;
+    stroke: var(--text-muted);
+    stroke-width: 2;
+    stroke-linecap: round;
+}
+
+.profile-info {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+.profile-info h1 {
+    margin: 0 0 var(--spacing-sm);
+    font-size: clamp(1.25rem, 1rem + 1vw, 1.6rem);
+    font-weight: 700;
+    color: var(--text-primary);
+}
+.profile-info p {
+    margin: 0 0 var(--spacing-sm);
+    font-size: 1rem;
+    color: var(--text-secondary);
+}
+.profile-info p:last-child { margin-bottom: 0; }
+.profile-info i { color: var(--secondary-color); }
+
+/* ---------- 4. Buttons ---------- */
+.profile-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-sm);
+    margin-top: var(--spacing-md);
+}
+
+/* Secondary (outline) button: Edit Profile, Connections */
+.profile-button-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-sm);
+    min-height: 44px;
+    padding: var(--spacing-sm) 14px;
+    background-color: transparent;
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-md);
+    font-family: inherit;
+    font-size: 0.95rem;
+    font-weight: 500;
+    text-decoration: none;
+    cursor: pointer;
+    transition: color var(--transition-fast),
+                border-color var(--transition-fast),
+                background-color var(--transition-fast);
+}
+.profile-button-secondary i { color: var(--primary-color); }
+.profile-button-secondary:hover {
+    background-color: var(--surface-hover-color);
+    border-color: var(--primary-color);
+}
+.profile-button-secondary:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 2px;
+}
+
+/* Small square icon button: edit (pencil) and add (plus) */
+.profile-icon-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0;
+    background-color: transparent;
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-md);
+    font-family: inherit;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: color var(--transition-fast),
+                border-color var(--transition-fast),
+                background-color var(--transition-fast);
+}
+.profile-icon-btn:hover {
+    background-color: var(--surface-hover-color);
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+}
+.profile-icon-btn:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 2px;
+}
+
+/* ---------- 5. Skill tables ---------- */
+.profile-skill-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+    color: var(--text-primary);
+}
+.profile-skill-table th,
+.profile-skill-table td {
+    padding: 10px 12px;
+    text-align: left;
+    border-bottom: 1px solid var(--border-color);
+    overflow-wrap: anywhere;
+}
+.profile-skill-table th {
+    font-weight: 600;
+    color: var(--text-secondary);
+}
+.profile-skill-table tbody tr {
+    transition: background-color var(--transition-fast);
+}
+.profile-skill-table tbody tr:hover {
+    background-color: var(--surface-hover-color);
+}
+/* Edit column stays as narrow as its button */
+.profile-skill-table th:last-child,
+.profile-skill-table td:last-child {
+    width: 1%;
+    text-align: center;
+    white-space: nowrap;
+}
+
+/* ---------- 6. Responsive ---------- */
+@media (max-width: 600px) {
+    .profile-avatar {
+        width: 84px;
+        height: 84px;
+    }
+}
+
+@media (max-width: 480px) {
+    .profile-card { padding: var(--spacing-md); }
+    .profile-actions .profile-button-secondary { flex: 1 1 100%; }
+    .profile-skill-table th,
+    .profile-skill-table td { padding: 10px var(--spacing-sm); }
+}

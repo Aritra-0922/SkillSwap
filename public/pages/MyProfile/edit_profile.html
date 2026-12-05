@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../../shared/css/global.css">
+  <link rel="stylesheet" href="../../shared/components/header/header.css">  
+  <link rel="stylesheet" href="edit_profile_1.css">
+    <title>SkillSwap - My Profile</title>
+</head>
+<body>
+
+    
+<div class="profile-section">
+  <div class="profile-card">
+
+  <div class="profile-cover">
+    <h2 class="profile-section-title"><span>Profile Cover</span>
+<button class="profile-icon-btn" type="button"><i class="fa-solid fa-pencil"></i></button></h2>
+    <p>Optional decorative background</p>
+  </div>
+
+  <div class="profile-main">
+    <div class="profile-avatar" aria-hidden="true">
+      <svg viewBox="0 0 24 24">
+        <circle cx="12" cy="8" r="3.5"/>
+        <path d="M5 20c0-3.9 3.1-6 7-6s7 2.1 7 6"/>
+      </svg>
+    </div>
+
+    <div class="profile-info">
+      <h1>Student Name</h1>
+      <p>upload a new peofile photo</p>
+      
+    </div>
+</div>
+
+  
+
+
+  <div class="profile-actions">
+    <div class="profile-edit-btn-row">
+    <button class="profile-button-secondary" type="button"><i class="fa fa-camera ajax-camera"></i> change photo</button>
+    <button class="profile-button-secondary profile-button-danger" type="button"><i class="fa fa-trash ajax-dustbin"></i> remove photo</button>
+</div>
+</div>
+    
+    <form class="profile-edit-form">
+      <h2 class="profile-edit-title">Personal Information</h2>
+      <div class="profile-edit-group">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" class="profile-edit-input" placeholder="your full name">
+</div>
+<div class="profile-edit-group">
+        <label for="email">Email address</label>
+        <input type="email" id="email" class="profile-edit-input" placeholder="your@email.com">
+</div>
+<div class="profile-edit-group">
+        <label for="about">About Me</label>
+        <textarea id="about"  class="profile-edit-input" placeholder="write something about yourself..."></textarea>
+</div>
+<hr class="profile-edit-divider">
+<h2 class="form-title">Educational Information</h2>
+<div class="profile-edit-group">
+  <label for="college">college/university</label>
+  <input type="text" id="college" class="profile-edit-input" placeholder="enter college name">
+  <label for="department">Department</label>
+  <input type="text" id="department" class="profile-edit-input" placeholder="Department name">
+  <label for="study year">Study year</label>
+  <select id="year" name="year" class="profile-edit-input">
+    <option value="" disabled selected>Select year</option>
+    <option value="1">1st year</option>
+    <option value="2">2nd year</option>
+    <option value="3">3rd year</option>
+    <option value="4">4th year</option>
+</select>
+<hr class="profile-edit-divider">
+<h2 class="form-title">Skill I can Teach</h2>
+<p>add the skill you are confident in teaching</p>
+<div class="profile-edit-chip">
+  <button class="pill" type="button">java<i class="fa fa-trash ajax-dustbin"></i></button>
+  <button class="pill" type="button">html & css<i class="fa fa-trash ajax-dustbin"></i></button>
+  <button class="pill" type="button">c programming<i class="fa fa-trash ajax-dustbin"></i></button>
+</div>
+<div class="profile-edit-group">
+  <label for="skill i know">Add another skill</label>
+  <input type="text" id="known" class="profile-edit-input" placeholder="add anothwer skill">
+  <hr class="profile-edit-divider">
+<h2 class="form-title">Skill I want to learn</h2>
+<p>add the skill you want to learn from others</p>
+<div class="profile-edit-btn-row profile-edit-chip-row">
+  <button class="pill" type="button">mathematics<i class="fa fa-trash ajax-dustbin"></i></button>
+  <button class="pill" type="button">python<i class="fa fa-trash ajax-dustbin"></i></button>
+</div>
+<div class="profile-edit-group">
+  <label for="skill i know">Add another skill</label>
+  <input type="text" id="known" class="profile-edit-input" placeholder="add anothwer skill">
+  <hr class="profile-edit-divider">
+  <div class="profile-edit-btn-row">
+    <h2 class="space">
+      <button class="profile-button-primary" type="submit"><i class="fa fa-thumbs-up ajax-thumb"></i>Submit</button>
+      <button class="profile-button-secondary" type="button"><i class="fa fa-xmark ajax-cross"></i>Cancel</button>
+</h2>
+</div>
+</div>
+</form>
+      
+  </div>
+
+</div>
+
+</body>
+</html>
