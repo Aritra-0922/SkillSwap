@@ -6,32 +6,30 @@
     <title>Profile Suggestions · SkillSwap</title>
 
     <!-- ORDER MATTERS: later files can use what earlier files define -->
-<link rel="stylesheet" href="../../../css/global.css">
-<!--<link rel="stylesheet" href="../../shared/components/header/header.css"> -->  
-<link rel="stylesheet" href="profile-card.css">
+    <link rel="stylesheet" href="../../../css/global.css">
+    <link rel="stylesheet" href="profile-card.css">
 </head>
 <body>
-    <header></header>
     <main class="home-main">
         <article class="home-profile-card">
 
             <div class="home-card-cover">
-                <span class="home-card-badge">Available · Weekends</span>
+                <span class="home-card-badge">Available · $AVL_TIME$</span>
             </div>
 
             <div class="home-card-body">
-                <img src="../../../assets/images/Argha.jpg" alt="Argha Ghosh" class="home-card-avatar">
+                <img src="../../../assets/images/Argha.jpg" alt="profile pic" class="home-card-avatar">
 
                 <div class="home-card-identity">
-                    <h3 class="home-card-name">Argha Ghosh</h3>
-                    <p class="home-card-headline">SDE at Google</p>
-                    <p class="home-card-mutual">10 mutual connections</p>
+                    <h3 class="home-card-name">$NAME$</h3>
+                    <p class="home-card-headline">$HEADLINE$</p>
+                    <p class="home-card-mutual"><span id="mutualConnectionNum">$MC_NUMBER$</span> mutual connections</p>
                 </div>
 
                 <div class="home-card-info">
                     <div class="home-card-row">
                         <span class="home-card-label">Can teach</span>
-                        <div class="home-card-tags">
+                        <div class="home-card-tags" id="canTeachContainer">
                             <span class="home-tag">Java</span>
                             <span class="home-tag">HTML</span>
                             <span class="home-tag">CSS</span>
@@ -40,7 +38,7 @@
 
                     <div class="home-card-row">
                         <span class="home-card-label">Wants to learn</span>
-                        <div class="home-card-tags">
+                        <div class="home-card-tags" id="wantTolearnContainer">
                             <span class="home-tag home-tag-learn">Python</span>
                             <span class="home-tag home-tag-learn">UI/UX Design</span>
                         </div>
@@ -48,7 +46,7 @@
 
                     <div class="home-card-row">
                         <span class="home-card-label">Experience</span>
-                        <span class="home-card-value">Intermediate</span>
+                        <span class="home-card-value">$EXPERIENCE_LEVEL$</span>
                     </div>
                 </div>
 

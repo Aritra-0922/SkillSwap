@@ -1,4 +1,4 @@
-export function replacePaths(codeStr, toReplacePathArr, replaceByPathArr) {
+export function replaceSubStrings(codeStr, toReplacePathArr, replaceByPathArr) {
     const len = toReplacePathArr.length;
 
     for(let i=0; i<len; i++) {

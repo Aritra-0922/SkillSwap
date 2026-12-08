@@ -1,0 +1,889 @@
+{
+  "students": [
+    {
+      "id": "stu_001",
+      "name": "Aarav Sharma",
+      "headline": "CS Undergrad | Full-Stack Developer | Hackathon Enthusiast",
+      "profilePhoto": "https://i.pravatar.cc/300?img=11",
+      "coverPhoto": "https://picsum.photos/seed/aarav-cover/1200/400",
+      "availableTime": [
+        "Weekends",
+        "Weekday evenings (7-9 PM)"
+      ],
+      "mutualConnections": 24,
+      "canTeach": [
+        "React",
+        "Node.js",
+        "MongoDB",
+        "Git & GitHub"
+      ],
+      "wantsToLearn": [
+        "Machine Learning",
+        "Docker",
+        "System Design"
+      ],
+      "experience": [
+        {
+          "title": "Frontend Intern",
+          "organization": "TechNova Pvt Ltd",
+          "duration": "3 months"
+        },
+        {
+          "title": "Hackathon Winner",
+          "organization": "Smart India Hackathon",
+          "duration": "2025"
+        }
+      ],
+      "proficiencyLevel": "Intermediate",
+      "university": "Jadavpur University",
+      "major": "Computer Science & Engineering",
+      "year": "3rd Year",
+      "location": "Kolkata, India",
+      "languages": [
+        "English",
+        "Hindi",
+        "Bengali"
+      ],
+      "interests": [
+        "Open Source",
+        "Chess",
+        "Cycling"
+      ],
+      "rating": 4.8,
+      "sessionsCompleted": 42,
+      "preferredMode": "Online",
+      "isVerified": true,
+      "bio": "Love building web apps and helping juniors get started with development.",
+      "socialLinks": {
+        "linkedin": "https://linkedin.com/in/aarav-sharma",
+        "github": "https://github.com/aaravsharma"
+      },
+      "joinedDate": "2025-06-14"
+    },
+    {
+      "id": "stu_002",
+      "name": "Priya Das",
+      "headline": "Data Science Student | Python & Analytics Mentor",
+      "profilePhoto": "https://i.pravatar.cc/300?img=47",
+      "coverPhoto": "https://picsum.photos/seed/priya-cover/1200/400",
+      "availableTime": [
+        "Weekends"
+      ],
+      "mutualConnections": 17,
+      "canTeach": [
+        "Python",
+        "Pandas",
+        "Data Visualization",
+        "SQL"
+      ],
+      "wantsToLearn": [
+        "Deep Learning",
+        "Public Speaking",
+        "Tableau"
+      ],
+      "experience": [
+        {
+          "title": "Data Analyst Intern",
+          "organization": "InsightEdge Analytics",
+          "duration": "4 months"
+        },
+        {
+          "title": "Teaching Assistant",
+          "organization": "Statistics Dept, Presidency University",
+          "duration": "1 year"
+        }
+      ],
+      "proficiencyLevel": "Experienced",
+      "university": "Presidency University",
+      "major": "Statistics",
+      "year": "Final Year",
+      "location": "Kolkata, India",
+      "languages": [
+        "English",
+        "Bengali"
+      ],
+      "interests": [
+        "Kaggle",
+        "Painting",
+        "Podcasts"
+      ],
+      "rating": 4.9,
+      "sessionsCompleted": 58,
+      "preferredMode": "Online",
+      "isVerified": true,
+      "bio": "Turning messy data into clear stories. Happy to explain stats the easy way.",
+      "socialLinks": {
+        "linkedin": "https://linkedin.com/in/priya-das",
+        "github": "https://github.com/priyadas"
+      },
+      "joinedDate": "2025-03-02"
+    },
+    {
+      "id": "stu_003",
+      "name": "Rohan Mehta",
+      "headline": "Mechanical Engineering | CAD & 3D Printing Maker",
+      "profilePhoto": "https://i.pravatar.cc/300?img=12",
+      "coverPhoto": "https://picsum.photos/seed/rohan-cover/1200/400",
+      "availableTime": [
+        "Saturday afternoons",
+        "Sunday mornings"
+      ],
+      "mutualConnections": 9,
+      "canTeach": [
+        "AutoCAD",
+        "SolidWorks",
+        "3D Printing",
+        "Basic Thermodynamics"
+      ],
+      "wantsToLearn": [
+        "Arduino",
+        "Python",
+        "Product Design"
+      ],
+      "experience": [
+        {
+          "title": "Design Intern",
+          "organization": "AutoWorks Engineering",
+          "duration": "2 months"
+        },
+        {
+          "title": "Team Lead",
+          "organization": "College Robotics Club",
+          "duration": "1 year"
+        }
+      ],
+      "proficiencyLevel": "Beginner",
+      "university": "NIT Durgapur",
+      "major": "Mechanical Engineering",
+      "year": "2nd Year",
+      "location": "Durgapur, India",
+      "languages": [
+        "English",
+        "Hindi",
+        "Gujarati"
+      ],
+      "interests": [
+        "Robotics",
+        "Cricket",
+        "Car Design"
+      ],
+      "rating": 4.6,
+      "sessionsCompleted": 19,
+      "preferredMode": "Offline",
+      "isVerified": false,
+      "bio": "I like making things that move. Let's build something together.",
+      "socialLinks": {
+        "linkedin": "https://linkedin.com/in/rohan-mehta",
+        "github": "https://github.com/rohanmehta"
+      },
+      "joinedDate": "2025-09-21"
+    },
+    {
+      "id": "stu_004",
+      "name": "Ananya Banerjee",
+      "headline": "UI/UX Design Student | Figma Lover",
+      "profilePhoto": "https://i.pravatar.cc/300?img=45",
+      "coverPhoto": "https://picsum.photos/seed/ananya-cover/1200/400",
+      "availableTime": [
+        "Weekends",
+        "Friday evenings"
+      ],
+      "mutualConnections": 31,
+      "canTeach": [
+        "Figma",
+        "Wireframing",
+        "Color Theory",
+        "Prototyping"
+      ],
+      "wantsToLearn": [
+        "HTML/CSS",
+        "Motion Design",
+        "User Research"
+      ],
+      "experience": [
+        {
+          "title": "UI/UX Intern",
+          "organization": "PixelCraft Studio",
+          "duration": "5 months"
+        },
+        {
+          "title": "Freelance Designer",
+          "organization": "Self-employed",
+          "duration": "1.5 years"
+        }
+      ],
+      "proficiencyLevel": "Experienced",
+      "university": "Calcutta University",
+      "major": "Fine Arts & Design",
+      "year": "3rd Year",
+      "location": "Kolkata, India",
+      "languages": [
+        "English",
+        "Bengali",
+        "Hindi"
+      ],
+      "interests": [
+        "Illustration",
+        "Travel",
+        "Photography"
+      ],
+      "rating": 4.9,
+      "sessionsCompleted": 63,
+      "preferredMode": "Hybrid",
+      "isVerified": true,
+      "bio": "Design is about empathy. I help beginners create clean, usable interfaces.",
+      "socialLinks": {
+        "linkedin": "https://linkedin.com/in/ananya-banerjee",
+        "behance": "https://behance.net/ananyab"
+      },
+      "joinedDate": "2025-01-18"
+    },
+    {
+      "id": "stu_005",
+      "name": "Mohammed Faizan",
+      "headline": "Electronics Student | Embedded Systems & IoT Tinkerer",
+      "profilePhoto": "https://i.pravatar.cc/300?img=33",
+      "coverPhoto": "https://picsum.photos/seed/faizan-cover/1200/400",
+      "availableTime": [
+        "Weekday evenings",
+        "Sundays"
+      ],
+      "mutualConnections": 12,
+      "canTeach": [
+        "Arduino",
+        "Raspberry Pi",
+        "C Programming",
+        "Circuit Design"
+      ],
+      "wantsToLearn": [
+        "PCB Design",
+        "Rust",
+        "Cloud IoT"
+      ],
+      "experience": [
+        {
+          "title": "Embedded Intern",
+          "organization": "SmartGrid Labs",
+          "duration": "3 months"
+        },
+        {
+          "title": "Project Lead",
+          "organization": "Smart Home Automation (College Project)",
+          "duration": "8 months"
+        }
+      ],
+      "proficiencyLevel": "Intermediate",
+      "university": "IIEST Shibpur",
+      "major": "Electronics & Telecommunication",
+      "year": "3rd Year",
+      "location": "Howrah, India",
+      "languages": [
+        "English",
+        "Hindi",
+        "Urdu"
+      ],
+      "interests": [
+        "Drones",
+        "Football",
+        "Gadget Teardowns"
+      ],
+      "rating": 4.7,
+      "sessionsCompleted": 27,
+      "preferredMode": "Online",
+      "isVerified": true,
+      "bio": "If it has a chip in it, I want to know how it works.",
+      "socialLinks": {
+        "linkedin": "https://linkedin.com/in/faizan-md",
+        "github": "https://github.com/faizan-iot"
+      },
+      "joinedDate": "2025-07-09"
+    },
+    {
+      "id": "stu_006",
+      "name": "Sneha Reddy",
+      "headline": "Biotech Student | Lab Techniques & Research Writing",
+      "profilePhoto": "https://i.pravatar.cc/300?img=49",
+      "coverPhoto": "https://picsum.photos/seed/sneha-cover/1200/400",
+      "availableTime": [
+        "Weekends"
+      ],
+      "mutualConnections": 8,
+      "canTeach": [
+        "Cell Biology",
+        "PCR Techniques",
+        "Research Paper Writing",
+        "Biostatistics"
+      ],
+      "wantsToLearn": [
+        "Bioinformatics",
+        "R Programming",
+        "Scientific Illustration"
+      ],
+      "experience": [
+        {
+          "title": "Research Intern",
+          "organization": "CSIR-IICB",
+          "duration": "2 months"
+        },
+        {
+          "title": "Co-author",
+          "organization": "Undergraduate Biotech Journal",
+          "duration": "2025"
+        }
+      ],
+      "proficiencyLevel": "Intermediate",
+      "university": "Vellore Institute of Technology",
+      "major": "Biotechnology",
+      "year": "Final Year",
+      "location": "Vellore, India",
+      "languages": [
+        "English",
+        "Telugu",
+        "Hindi"
+      ],
+      "interests": [
+        "Genetics",
+        "Classical Dance",
+        "Reading"
+      ],
+      "rating": 4.8,
+      "sessionsCompleted": 34,
+      "preferredMode": "Online",
+      "isVerified": true,
+      "bio": "Curious about life at the molecular level and happy to share what I know.",
+      "socialLinks": {
+        "linkedin": "https://linkedin.com/in/sneha-reddy",
+        "researchgate": "https://researchgate.net/profile/Sneha-Reddy"
+      },
+      "joinedDate": "2025-04-27"
+    },
+    {
+      "id": "stu_007",
+      "name": "Arjun Nair",
+      "headline": "Commerce Student | Finance & Excel Wizard",
+      "profilePhoto": "https://i.pravatar.cc/300?img=15",
+      "coverPhoto": "https://picsum.photos/seed/arjun-cover/1200/400",
+      "availableTime": [
+        "Weekday evenings (6-8 PM)",
+        "Saturdays"
+      ],
+      "mutualConnections": 20,
+      "canTeach": [
+        "Advanced Excel",
+        "Financial Accounting",
+        "Stock Market Basics",
+        "Budgeting"
+      ],
+      "wantsToLearn": [
+        "Python for Finance",
+        "Investment Banking",
+        "Public Speaking"
+      ],
+      "experience": [
+        {
+          "title": "Finance Intern",
+          "organization": "Wealthwise Advisors",
+          "duration": "3 months"
+        },
+        {
+          "title": "Treasurer",
+          "organization": "College Commerce Society",
+          "duration": "1 year"
+        }
+      ],
+      "proficiencyLevel": "Beginner",
+      "university": "St. Xavier's College, Kolkata",
+      "major": "B.Com (Honours)",
+      "year": "2nd Year",
+      "location": "Kolkata, India",
+      "languages": [
+        "English",
+        "Malayalam",
+        "Hindi"
+      ],
+      "interests": [
+        "Investing",
+        "Badminton",
+        "Debating"
+      ],
+      "rating": 4.5,
+      "sessionsCompleted": 22,
+      "preferredMode": "Hybrid",
+      "isVerified": false,
+      "bio": "Making money topics simple for students who think finance is boring.",
+      "socialLinks": {
+        "linkedin": "https://linkedin.com/in/arjun-nair"
+      },
+      "joinedDate": "2025-08-12"
+    },
+    {
+      "id": "stu_008",
+      "name": "Ishita Kapoor",
+      "headline": "English Literature Student | Creative Writer & Editor",
+      "profilePhoto": "https://i.pravatar.cc/300?img=44",
+      "coverPhoto": "https://picsum.photos/seed/ishita-cover/1200/400",
+      "availableTime": [
+        "Weekends",
+        "Late nights (9-11 PM)"
+      ],
+      "mutualConnections": 15,
+      "canTeach": [
+        "Creative Writing",
+        "Essay Writing",
+        "Proofreading",
+        "IELTS Speaking"
+      ],
+      "wantsToLearn": [
+        "Video Editing",
+        "Screenwriting",
+        "SEO Writing"
+      ],
+      "experience": [
+        {
+          "title": "Content Writer",
+          "organization": "WordSmith Media",
+          "duration": "6 months"
+        },
+        {
+          "title": "Editor",
+          "organization": "College Literary Magazine",
+          "duration": "1 year"
+        }
+      ],
+      "proficiencyLevel": "Experienced",
+      "university": "Delhi University",
+      "major": "English Honours",
+      "year": "3rd Year",
+      "location": "New Delhi, India",
+      "languages": [
+        "English",
+        "Hindi",
+        "Punjabi"
+      ],
+      "interests": [
+        "Poetry",
+        "Theatre",
+        "Book Clubs"
+      ],
+      "rating": 4.9,
+      "sessionsCompleted": 51,
+      "preferredMode": "Online",
+      "isVerified": true,
+      "bio": "Words are my playground. I help others find their voice on the page.",
+      "socialLinks": {
+        "linkedin": "https://linkedin.com/in/ishita-kapoor",
+        "medium": "https://medium.com/@ishitawrites"
+      },
+      "joinedDate": "2025-02-05"
+    },
+    {
+      "id": "stu_009",
+      "name": "Vikram Singh",
+      "headline": "Civil Engineering Student | Structural Analysis & Surveying",
+      "profilePhoto": "https://i.pravatar.cc/300?img=52",
+      "coverPhoto": "https://picsum.photos/seed/vikram-cover/1200/400",
+      "availableTime": [
+        "Sundays"
+      ],
+      "mutualConnections": 6,
+      "canTeach": [
+        "STAAD Pro",
+        "Surveying",
+        "Engineering Mechanics",
+        "AutoCAD Civil 3D"
+      ],
+      "wantsToLearn": [
+        "Revit",
+        "Project Management",
+        "Sustainable Design"
+      ],
+      "experience": [
+        {
+          "title": "Site Intern",
+          "organization": "BuildRight Constructions",
+          "duration": "2 months"
+        }
+      ],
+      "proficiencyLevel": "Beginner",
+      "university": "IIT Kharagpur",
+      "major": "Civil Engineering",
+      "year": "2nd Year",
+      "location": "Kharagpur, India",
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "interests": [
+        "Architecture",
+        "Trekking",
+        "Volleyball"
+      ],
+      "rating": 4.4,
+      "sessionsCompleted": 11,
+      "preferredMode": "Offline",
+      "isVerified": false,
+      "bio": "Future bridge builder. Ask me anything about beams and loads.",
+      "socialLinks": {
+        "linkedin": "https://linkedin.com/in/vikram-singh"
+      },
+      "joinedDate": "2025-10-03"
+    },
+    {
+      "id": "stu_010",
+      "name": "Tanvi Joshi",
+      "headline": "Psychology Student | Mental Wellness & Study Skills Coach",
+      "profilePhoto": "https://i.pravatar.cc/300?img=48",
+      "coverPhoto": "https://picsum.photos/seed/tanvi-cover/1200/400",
+      "availableTime": [
+        "Weekends",
+        "Wednesday evenings"
+      ],
+      "mutualConnections": 27,
+      "canTeach": [
+        "Study Techniques",
+        "Time Management",
+        "Intro Psychology",
+        "Research Methods"
+      ],
+      "wantsToLearn": [
+        "SPSS",
+        "Counselling Skills",
+        "Data Storytelling"
+      ],
+      "experience": [
+        {
+          "title": "Peer Counsellor",
+          "organization": "University Wellness Cell",
+          "duration": "1 year"
+        },
+        {
+          "title": "Research Assistant",
+          "organization": "Cognitive Science Lab",
+          "duration": "6 months"
+        }
+      ],
+      "proficiencyLevel": "Intermediate",
+      "university": "Fergusson College",
+      "major": "Psychology",
+      "year": "3rd Year",
+      "location": "Pune, India",
+      "languages": [
+        "English",
+        "Marathi",
+        "Hindi"
+      ],
+      "interests": [
+        "Mindfulness",
+        "Journaling",
+        "Baking"
+      ],
+      "rating": 4.9,
+      "sessionsCompleted": 47,
+      "preferredMode": "Online",
+      "isVerified": true,
+      "bio": "Learning smarter, not harder. I help students beat burnout and build good habits.",
+      "socialLinks": {
+        "linkedin": "https://linkedin.com/in/tanvi-joshi"
+      },
+      "joinedDate": "2025-05-30"
+    },
+    {
+      "id": "stu_011",
+      "name": "Kabir Chatterjee",
+      "headline": "Music & Sound Production Student | Guitarist",
+      "profilePhoto": "https://i.pravatar.cc/300?img=13",
+      "coverPhoto": "https://picsum.photos/seed/kabir-cover/1200/400",
+      "availableTime": [
+        "Saturday evenings",
+        "Sunday afternoons"
+      ],
+      "mutualConnections": 19,
+      "canTeach": [
+        "Acoustic Guitar",
+        "Music Theory",
+        "Ableton Live",
+        "Songwriting"
+      ],
+      "wantsToLearn": [
+        "Mixing & Mastering",
+        "Piano",
+        "Music Business"
+      ],
+      "experience": [
+        {
+          "title": "Session Guitarist",
+          "organization": "Local Indie Bands",
+          "duration": "3 years"
+        },
+        {
+          "title": "Sound Intern",
+          "organization": "SoundWave Studios",
+          "duration": "4 months"
+        }
+      ],
+      "proficiencyLevel": "Intermediate",
+      "university": "Rabindra Bharati University",
+      "major": "Music",
+      "year": "2nd Year",
+      "location": "Kolkata, India",
+      "languages": [
+        "English",
+        "Bengali",
+        "Hindi"
+      ],
+      "interests": [
+        "Jam Sessions",
+        "Vinyl Records",
+        "Street Food"
+      ],
+      "rating": 4.7,
+      "sessionsCompleted": 38,
+      "preferredMode": "Hybrid",
+      "isVerified": true,
+      "bio": "Music is better when shared. Let's jam and learn together.",
+      "socialLinks": {
+        "instagram": "https://instagram.com/kabir.strings",
+        "youtube": "https://youtube.com/@kabirstrings"
+      },
+      "joinedDate": "2025-03-19"
+    },
+    {
+      "id": "stu_012",
+      "name": "Nisha Verma",
+      "headline": "Law Student | Legal Research & Moot Court Enthusiast",
+      "profilePhoto": "https://i.pravatar.cc/300?img=32",
+      "coverPhoto": "https://picsum.photos/seed/nisha-cover/1200/400",
+      "availableTime": [
+        "Weekends"
+      ],
+      "mutualConnections": 13,
+      "canTeach": [
+        "Legal Research",
+        "Constitutional Law Basics",
+        "Moot Court Prep",
+        "Case Brief Writing"
+      ],
+      "wantsToLearn": [
+        "Corporate Law",
+        "French",
+        "Negotiation"
+      ],
+      "experience": [
+        {
+          "title": "Legal Intern",
+          "organization": "Verma & Associates",
+          "duration": "2 months"
+        },
+        {
+          "title": "Best Speaker",
+          "organization": "National Moot Court Competition",
+          "duration": "2025"
+        }
+      ],
+      "proficiencyLevel": "Intermediate",
+      "university": "NUJS Kolkata",
+      "major": "B.A. LL.B.",
+      "year": "3rd Year",
+      "location": "Kolkata, India",
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "interests": [
+        "Debate",
+        "Current Affairs",
+        "Fiction"
+      ],
+      "rating": 4.8,
+      "sessionsCompleted": 29,
+      "preferredMode": "Online",
+      "isVerified": true,
+      "bio": "Making law approachable, one case at a time.",
+      "socialLinks": {
+        "linkedin": "https://linkedin.com/in/nisha-verma"
+      },
+      "joinedDate": "2025-06-01"
+    },
+    {
+      "id": "stu_013",
+      "name": "Dev Patel",
+      "headline": "AI/ML Student | Computer Vision Researcher",
+      "profilePhoto": "https://i.pravatar.cc/300?img=14",
+      "coverPhoto": "https://picsum.photos/seed/dev-cover/1200/400",
+      "availableTime": [
+        "Weekends",
+        "Weekday nights (10 PM-12 AM)"
+      ],
+      "mutualConnections": 22,
+      "canTeach": [
+        "PyTorch",
+        "OpenCV",
+        "Linear Algebra",
+        "Neural Networks"
+      ],
+      "wantsToLearn": [
+        "MLOps",
+        "Reinforcement Learning",
+        "Technical Writing"
+      ],
+      "experience": [
+        {
+          "title": "ML Research Intern",
+          "organization": "VisionAI Labs",
+          "duration": "6 months"
+        },
+        {
+          "title": "Kaggle Expert",
+          "organization": "Kaggle",
+          "duration": "2 years"
+        }
+      ],
+      "proficiencyLevel": "Experienced",
+      "university": "IIT Bombay",
+      "major": "Computer Science (AI Specialization)",
+      "year": "Final Year",
+      "location": "Mumbai, India",
+      "languages": [
+        "English",
+        "Gujarati",
+        "Hindi"
+      ],
+      "interests": [
+        "Research Papers",
+        "Gaming",
+        "Table Tennis"
+      ],
+      "rating": 4.9,
+      "sessionsCompleted": 72,
+      "preferredMode": "Online",
+      "isVerified": true,
+      "bio": "Teaching machines to see, and people to code them.",
+      "socialLinks": {
+        "linkedin": "https://linkedin.com/in/dev-patel",
+        "github": "https://github.com/devpatel-ml"
+      },
+      "joinedDate": "2024-12-11"
+    },
+    {
+      "id": "stu_014",
+      "name": "Riya Ghosh",
+      "headline": "Mass Communication Student | Video Editor & Content Creator",
+      "profilePhoto": "https://i.pravatar.cc/300?img=41",
+      "coverPhoto": "https://picsum.photos/seed/riya-cover/1200/400",
+      "availableTime": [
+        "Weekends",
+        "Tuesday evenings"
+      ],
+      "mutualConnections": 35,
+      "canTeach": [
+        "Video Editing (Premiere Pro)",
+        "Social Media Strategy",
+        "Storytelling",
+        "Photography"
+      ],
+      "wantsToLearn": [
+        "After Effects",
+        "Podcasting",
+        "Data Journalism"
+      ],
+      "experience": [
+        {
+          "title": "Social Media Intern",
+          "organization": "BrandBuzz Agency",
+          "duration": "4 months"
+        },
+        {
+          "title": "YouTube Creator",
+          "organization": "Own Channel (12K subscribers)",
+          "duration": "2 years"
+        }
+      ],
+      "proficiencyLevel": "Intermediate",
+      "university": "St. Xavier's University, Kolkata",
+      "major": "Mass Communication & Journalism",
+      "year": "2nd Year",
+      "location": "Kolkata, India",
+      "languages": [
+        "English",
+        "Bengali",
+        "Hindi"
+      ],
+      "interests": [
+        "Filmmaking",
+        "Travel Vlogs",
+        "Street Photography"
+      ],
+      "rating": 4.8,
+      "sessionsCompleted": 44,
+      "preferredMode": "Hybrid",
+      "isVerified": true,
+      "bio": "I turn ideas into videos people actually want to watch.",
+      "socialLinks": {
+        "instagram": "https://instagram.com/riya.creates",
+        "youtube": "https://youtube.com/@riyacreates"
+      },
+      "joinedDate": "2025-02-23"
+    },
+    {
+      "id": "stu_015",
+      "name": "Siddharth Rao",
+      "headline": "Physics Student | Math Olympiad Medalist & Tutor",
+      "profilePhoto": "https://i.pravatar.cc/300?img=60",
+      "coverPhoto": "https://picsum.photos/seed/siddharth-cover/1200/400",
+      "availableTime": [
+        "Saturdays",
+        "Sundays",
+        "Weekday evenings (5-7 PM)"
+      ],
+      "mutualConnections": 16,
+      "canTeach": [
+        "Calculus",
+        "Classical Mechanics",
+        "Quantum Physics Basics",
+        "Competitive Math"
+      ],
+      "wantsToLearn": [
+        "Computational Physics",
+        "LaTeX",
+        "Astrophysics"
+      ],
+      "experience": [
+        {
+          "title": "Math Tutor",
+          "organization": "Private Tutoring",
+          "duration": "2 years"
+        },
+        {
+          "title": "Silver Medalist",
+          "organization": "National Math Olympiad",
+          "duration": "2023"
+        }
+      ],
+      "proficiencyLevel": "Experienced",
+      "university": "IISER Kolkata",
+      "major": "Physics",
+      "year": "2nd Year",
+      "location": "Mohanpur, India",
+      "languages": [
+        "English",
+        "Kannada",
+        "Hindi"
+      ],
+      "interests": [
+        "Stargazing",
+        "Puzzles",
+        "Science Fiction"
+      ],
+      "rating": 4.9,
+      "sessionsCompleted": 66,
+      "preferredMode": "Hybrid",
+      "isVerified": true,
+      "bio": "Physics isn't scary once you see the patterns. Let me show you.",
+      "socialLinks": {
+        "linkedin": "https://linkedin.com/in/siddharth-rao",
+        "github": "https://github.com/sidrao-physics"
+      },
+      "joinedDate": "2025-01-07"
+    }
+  ]
+}
