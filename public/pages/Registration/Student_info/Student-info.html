@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration page</title>
+    <link rel="stylesheet" href="../../../shared/css/global.css">
+    <link rel="stylesheet" href="Student-info.css">
+
+</head>
+
+<body id="studentinfo">
+    <header>
+        <h1>SkillSwap</h1>
+        <p>LEARN TOGETHER. GROW TOGETHER.</p>
+    </header>
+    <main>
+        <h2>Complete your student profile</h2>
+        <p>Tell us about your academic background</p>
+
+        <!-- Registration Progress -->
+        <div>
+            <a href="../../Registration/Account_details/account.html">01 Account Details</a>
+            <a href="../../Registration/Student_info/Student-info.html">02 Student Profile</a>
+            <a href="../../Registration/Skills_section/Skills.html">03 Skills Section</a>
+        </div>
+
+        <section>
+            <h3>Academic Information</h3>
+            <form id="studentinfoForm" action="../../Registration/Skills_section/Skills.html" method="POST">
+
+                <!-- Student ID / Roll Number -->
+                <label for="studentId">Student ID / Roll Number *</label>
+                <input type="text" id="studentId" name="studentId" placeholder="Enter your student ID or roll number"
+                    required>
+
+                <br><br>
+
+                <!-- College Name -->
+                <label for="collegeName">College Name *</label>
+                <input type="text" id="collegeName" name="collegeName" placeholder="Enter your college name" required>
+
+                <br><br>
+
+                <!-- Department -->
+                <label for="department">Department *</label>
+                <input type="text" id="department" name="department" placeholder="Enter your department" required>
+
+                <br><br>
+
+                <!-- Course -->
+                <label for="course">Course *</label>
+                <input type="text" id="course" name="course" placeholder="e.g. B.Tech, B.Sc, BCA" required>
+
+                <br><br>
+
+                <!-- Year -->
+                <label for="year">Year of Study *</label>
+                <select id="year" name="year" required>
+                    <option value="">Select your year</option>
+                    <option value="1">1st Year</option>
+                    <option value="2">2nd Year</option>
+                    <option value="3">3rd Year</option>
+                    <option value="4">4th Year</option>
+                    <option value="5">5th Year</option>
+                </select>
+
+                <br><br>
+
+                <!-- Semester -->
+                <label for="semester">Semester *</label>
+                <select id="semester" name="semester" required>
+                    <option value="">Select your semester</option>
+                    <option value="1">Semester 1</option>
+                    <option value="2">Semester 2</option>
+                    <option value="3">Semester 3</option>
+                    <option value="4">Semester 4</option>
+                    <option value="5">Semester 5</option>
+                    <option value="6">Semester 6</option>
+                    <option value="7">Semester 7</option>
+                    <option value="8">Semester 8</option>
+                </select>
+
+                <br><br>
+
+                <!-- <button type="submit">
+                    Next →
+                </button> -->
+
+                <a href="../../Registration/Skills_section/Skills.html" class="continue-btn">
+                    <button type="button">Continue</button>
+                </a>
+            </form>
+
+        </section>
+
+    </main>
+    <!-- <script src="Student-info.js"></script> -->
+</body>
+
+</html>
